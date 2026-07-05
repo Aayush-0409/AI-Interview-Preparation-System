@@ -1,0 +1,114 @@
+[
+  {
+    "topic": "Arrays",
+    "questions": [
+      "Find the largest element in an array.",
+      "Find the second largest element.",
+      "Check if an array is sorted.",
+      "Remove duplicates from a sorted array.",
+      "Move all zeros to the end.",
+      "Left rotate an array by K positions.",
+      "Two Sum Problem.",
+      "Kadane's Algorithm (Maximum Subarray Sum).",
+      "Best Time to Buy and Sell Stock.",
+      "Merge Two Sorted Arrays."
+    ]
+  },
+  {
+    "topic": "Linked List",
+    "questions": [
+      "Reverse a Linked List.",
+      "Find the middle of a Linked List.",
+      "Detect a loop in a Linked List.",
+      "Remove the Nth node from the end.",
+      "Merge two sorted Linked Lists.",
+      "Check if a Linked List is a palindrome.",
+      "Reverse Linked List in groups of K.",
+      "Find the intersection point of two Linked Lists."
+    ]
+  },
+  {
+    "topic": "Stack",
+    "questions": [
+      "Implement Stack using Arrays.",
+      "Implement Stack using Queues.",
+      "Valid Parentheses Problem.",
+      "Next Greater Element.",
+      "Largest Rectangle in Histogram.",
+      "Min Stack.",
+      "Infix to Postfix Conversion.",
+      "Evaluate Postfix Expression."
+    ]
+  },
+  {
+    "topic": "Queue",
+    "questions": [
+      "Implement Queue using Arrays.",
+      "Implement Queue using Stacks.",
+      "Circular Queue.",
+      "Sliding Window Maximum.",
+      "First Negative Number in Every Window.",
+      "Rotten Oranges Problem.",
+      "Implement Deque.",
+      "Recent Counter Design."
+    ]
+  },
+  {
+    "topic": "Recursion",
+    "questions": [
+      "Print numbers from 1 to N using recursion.",
+      "Print numbers from N to 1 using recursion.",
+      "Factorial using recursion.",
+      "Fibonacci using recursion.",
+      "Reverse an array using recursion.",
+      "Check if a string is a palindrome using recursion.",
+      "Generate all subsets.",
+      "Generate all permutations."
+    ]
+  },
+  {
+    "topic": "Trees",
+    "questions": [
+      "Inorder Traversal.",
+      "Preorder Traversal.",
+      "Postorder Traversal.",
+      "Level Order Traversal.",
+      "Height of a Binary Tree.",
+      "Diameter of a Binary Tree.",
+      "Check if a Binary Tree is balanced.",
+      "Lowest Common Ancestor.",
+      "Binary Tree Right View.",
+      "Serialize and Deserialize Binary Tree."
+    ]
+  },
+  {
+    "topic": "Operating System",
+    "questions": [
+      "What is an Operating System?",
+      "Explain the Process Life Cycle.",
+      "Difference between Process and Thread.",
+      "What is Context Switching?",
+      "What is Deadlock? Explain its conditions.",
+      "What is Paging?",
+      "Difference between Paging and Segmentation.",
+      "What is Virtual Memory?",
+      "Explain CPU Scheduling Algorithms.",
+      "Difference between Mutex and Semaphore."
+    ]
+  },
+  {
+    "topic": "DBMS",
+    "questions": [
+      "What is DBMS?",
+      "Difference between DBMS and RDBMS.",
+      "Explain ACID Properties.",
+      "What are Primary Key and Foreign Key?",
+      "What is Normalization?",
+      "Explain different types of JOINs.",
+      "What is Indexing?",
+      "Difference between DELETE, TRUNCATE, and DROP.",
+      "What are Transactions?",
+      "Explain SQL Constraints."
+    ]
+  }
+]
