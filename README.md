@@ -62,3 +62,63 @@ Before running this project, install:
 
 ---
 
+# 📸 Application Preview
+
+## 🏠 Home Dashboard
+
+<img width="1354" height="626" alt="AI Interview Preparation Project" src="https://github.com/user-attachments/assets/b610134a-2b2e-4ea4-95b3-a537faa151ba" />
+
+---
+
+## 📊 Student Profile
+
+<img width="1353" height="609" alt="AI Interview Preparation Project Student Profile" src="https://github.com/user-attachments/assets/d6093093-dc14-41ee-9f5e-fb959703f385" />
+
+---
+
+## 🧠 Skill Assesment
+
+<img width="1320" height="614" alt="AI Interview Preparation Project Skill Assesment" src="https://github.com/user-attachments/assets/89e1fa9c-20da-4fd9-ae33-2bd05226cbbd" />
+
+---
+
+## 💡 Interview Question Generator
+
+<img width="1347" height="598" alt="Interview Question Generator" src="https://github.com/user-attachments/assets/45fb7854-d7c4-4077-98cd-cf2be27fba46" />
+
+---
+# ⚙️ Installation
+
+## 1️⃣ Clone Repository
+
+```bash
+git clone https://github.com/YOUR_USERNAME/ai-interview-preparation-system.git
+```
+
+---
+
+## 2️⃣ Go To Project Folder
+
+```bash
+cd ai-interview-preparation-system
+```
+
+---
+
+## 3️⃣ Install Required Libraries
+
+```bash
+pip install -r requirements.txt
+```
+
+---
+
+## 4️⃣ Run Streamlit Application
+
+```bash
+streamlit run app.py
+```
+
+---
+
+
